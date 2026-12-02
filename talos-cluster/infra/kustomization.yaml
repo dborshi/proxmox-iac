@@ -10,3 +10,4 @@ resources:
   - nvidia-plugin
   - immich
   - arr
+  - mosquitto
