@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: immich
-      version: 0.13.2
+      version: 0.14.0
 
       sourceRef:
         kind: HelmRepository
@@ -32,7 +32,7 @@ spec:
           main:
 
             image:
-              tag: v3.2.2
+              tag: v4.0.1@sha256:f77527b0defb6cb2a031913d654664096258383d80888cae77c15661b9593907
 
             env:
 
@@ -118,7 +118,7 @@ spec:
           containers:
             main:
               image:
-                tag: v3.2.2-cuda
+                tag: v4.0.1-cuda@sha256:2706febbca9f005b4eddb8c0e4dac827f627e510a6c68d8212acb24775cfd92f
               resources:
                 limits:
                   nvidia.com/gpu.shared: "1"
