@@ -110,6 +110,7 @@ spec:
       
       controllers:
         main:
+          strategy: Recreate
           pod:
             runtimeClassName: nvidia
             nodeSelector:
