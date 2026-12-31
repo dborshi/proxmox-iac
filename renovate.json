@@ -1,0 +1,23 @@
+
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "includePaths": [
+    "talos-cluster/infra/**"
+  ],
+  "flux": {
+    "managerFilePatterns": [
+      "/^talos-cluster\\/infra\\/.*\\.ya?ml$/"
+    ]
+  },
+  "kubernetes": {
+    "managerFilePatterns": [
+      "/^talos-cluster\\/infra\\/.*\\.ya?ml$/"
+    ]
+  },
+  "docker": {
+    "pinDigests": true
+  }
+}
