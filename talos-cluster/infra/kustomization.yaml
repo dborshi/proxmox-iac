@@ -11,3 +11,5 @@ resources:
   - immich
   - arr
   - mosquitto
+  - renovate
+  

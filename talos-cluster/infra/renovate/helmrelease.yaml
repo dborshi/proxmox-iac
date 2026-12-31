@@ -1,0 +1,32 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: renovate
+  namespace: renovate
+spec:
+  interval: 1h
+  releaseName: renovate
+  chartRef:
+    kind: OCIRepository
+    name: renovate
+  values:
+    cronjob:
+      schedule: "0 * * * *"
+      timeZone: "Europe/Tirana"
+      concurrencyPolicy: Forbid
+    existingSecret: renovate-env
+    renovate:
+      config: |
+        {
+          "platform": "forgejo",
+          "endpoint": "https://git.dbnet.work/api/v1",
+          "gitAuthor": "Renovate Bot <renovate@dbnet.work>",
+          "autodiscover": true,
+          "onboarding": true
+        }
+    resources:
+      requests:
+        cpu: 100m
+        memory: 512Mi
+      limits:
+        memory: 2Gi
