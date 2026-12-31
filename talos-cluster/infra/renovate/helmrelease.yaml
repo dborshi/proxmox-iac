@@ -12,7 +12,7 @@ spec:
   values:
     cronjob:
       schedule: "0 * * * *"
-      timeZone: "Europe/Tirana"
+      timeZone: "Europe/Tirane"
       concurrencyPolicy: Forbid
     existingSecret: renovate-env
     renovate:
