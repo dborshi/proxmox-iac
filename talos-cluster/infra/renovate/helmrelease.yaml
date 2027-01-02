@@ -10,6 +10,7 @@ spec:
     kind: OCIRepository
     name: renovate
   values:
+    automountServiceAccountToken: false
     cronjob:
       schedule: "0 * * * *"
       timeZone: "Europe/Tirane"
